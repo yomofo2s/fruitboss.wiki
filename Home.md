@@ -1,0 +1,3 @@
+Welcome to the Fruitboss wiki!
+
+This site is currently under revamping...
